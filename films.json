@@ -1,0 +1,194 @@
+[
+    {
+        "id": 1,
+        "title": "Интерстеллар",
+        "genre": "Фантастика",
+        "duration_minutes": 169,
+        "age_rating": "12+",
+        "is_available": true,
+        "description": "Путешествие исследователей за пределы Солнечной системы.",
+        "sessions": [
+            "10:30",
+            "14:20",
+            "19:10"
+        ],
+        "hall": {
+            "number": 1,
+            "format": "IMAX",
+            "seats": 120
+        },
+        "director": "Кристофер Нолан"
+    },
+    {
+        "id": 2,
+        "title": "Начало",
+        "genre": "Фантастика, триллер",
+        "duration_minutes": 148,
+        "age_rating": "12+",
+        "is_available": true,
+        "description": "История о проникновении в сны людей.",
+        "sessions": [
+            "11:00",
+            "16:00",
+            "20:30"
+        ],
+        "hall": {
+            "number": 2,
+            "format": "2D",
+            "seats": 90
+        },
+        "director": "Кристофер Нолан"
+    },
+    {
+        "id": 3,
+        "title": "Титаник",
+        "genre": "Драма, мелодрама",
+        "duration_minutes": 195,
+        "age_rating": "12+",
+        "is_available": true,
+        "description": "История любви на борту известного лайнера.",
+        "sessions": [
+            "12:15",
+            "18:00"
+        ],
+        "hall": {
+            "number": 3,
+            "format": "2D",
+            "seats": 100
+        },
+        "director": "Джеймс Кэмерон"
+    },
+    {
+        "id": 4,
+        "title": "Король Лев",
+        "genre": "Мультфильм",
+        "duration_minutes": 88,
+        "age_rating": "6+",
+        "is_available": true,
+        "description": "История львёнка Симбы и его взросления.",
+        "sessions": [
+            "09:30",
+            "13:00",
+            "17:15"
+        ],
+        "hall": {
+            "number": 4,
+            "format": "3D",
+            "seats": 80
+        },
+        "director": "Роджер Аллерс"
+    },
+    {
+        "id": 5,
+        "title": "Матрица",
+        "genre": "Фантастика, боевик",
+        "duration_minutes": 136,
+        "age_rating": "16+",
+        "is_available": true,
+        "description": "Программист узнаёт, что привычный мир является симуляцией.",
+        "sessions": [
+            "14:00",
+            "19:45"
+        ],
+        "hall": {
+            "number": 1,
+            "format": "IMAX",
+            "seats": 120
+        },
+        "director": "Лана и Лилли Вачовски"
+    },
+    {
+        "id": 6,
+        "title": "Гарри Поттер и философский камень",
+        "genre": "Фэнтези",
+        "duration_minutes": 152,
+        "age_rating": "6+",
+        "is_available": true,
+        "description": "Мальчик узнаёт о своём волшебном происхождении.",
+        "sessions": [
+            "10:00",
+            "15:30"
+        ],
+        "hall": {
+            "number": 2,
+            "format": "2D",
+            "seats": 90
+        },
+        "director": "Крис Коламбус"
+    },
+    {
+        "id": 7,
+        "title": "Человек-паук: Через вселенные",
+        "genre": "Мультфильм, фантастика",
+        "duration_minutes": 117,
+        "age_rating": "12+",
+        "is_available": false,
+        "description": "Майлз Моралес встречает героев из других вселенных.",
+        "sessions": [],
+        "hall": {
+            "number": 5,
+            "format": "2D",
+            "seats": 75
+        },
+        "director": "Боб Персикетти"
+    },
+    {
+        "id": 8,
+        "title": "Один дома",
+        "genre": "Комедия",
+        "duration_minutes": 103,
+        "age_rating": "6+",
+        "is_available": true,
+        "description": "Мальчик остаётся один дома на время праздников.",
+        "sessions": [
+            "11:45",
+            "16:20",
+            "21:00"
+        ],
+        "hall": {
+            "number": 3,
+            "format": "2D",
+            "seats": 100
+        },
+        "director": "Крис Коламбус"
+    },
+    {
+        "id": 9,
+        "title": "Дюна",
+        "genre": "Фантастика, приключения",
+        "duration_minutes": 155,
+        "age_rating": "12+",
+        "is_available": true,
+        "description": "История Пола Атрейдеса на пустынной планете Арракис.",
+        "sessions": [
+            "13:10",
+            "18:40"
+        ],
+        "hall": {
+            "number": 1,
+            "format": "IMAX",
+            "seats": 120
+        },
+        "director": "Дени Вильнёв"
+    },
+    {
+        "id": 10,
+        "title": "Тайна Коко",
+        "genre": "Мультфильм, приключения",
+        "duration_minutes": 105,
+        "age_rating": "6+",
+        "is_available": true,
+        "description": "Мальчик отправляется в удивительное путешествие в мир предков.",
+        "sessions": [
+            "09:50",
+            "14:30",
+            "17:50"
+        ],
+        "hall": {
+            "number": 4,
+            "format": "3D",
+            "seats": 80
+        },
+        "director": null
+    }
+]
